@@ -63,5 +63,6 @@ npm run ng -- generate component
 npm run ng -- generate service
 
 ng build --prod
+npm run build
 
 
